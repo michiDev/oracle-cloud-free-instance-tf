@@ -1,0 +1,25 @@
+# Copy this file to terraform.tfvars and fill in your actual values
+
+# OCI Provider Configuration
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaaaaaa..."
+user_ocid        = "ocid1.user.oc1..aaaaaaaa..."
+private_key_path = "~/.oci/oci_api_key.pem"
+fingerprint      = "xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx"
+region           = "eu-frankfurt-1"
+
+# Instance Configuration
+compartment_id         = "ocid1.compartment.oc1..aaaaaaaa..."  # Or use tenancy OCID for root compartment
+availability_domain    = "3"  # 1, 2, or 3
+subnet_id              = "ocid1.subnet.oc1.region.aaaaaaaa..."
+instance_display_name  = "my-instance"
+source_image_id        = "ocid1.image.oc1.region.aaaaaaaa..."
+
+# SSH Configuration
+ssh_public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQ... your-key-name"
+
+# Optional Overrides
+# instance_shape     = "VM.Standard.A1.Flex"
+# instance_ocpus     = 4
+# instance_memory_gb = 24
+# assign_public_ip   = true
+# enable_monitoring  = true
